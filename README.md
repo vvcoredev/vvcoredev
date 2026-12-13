@@ -14,7 +14,7 @@
 
 ### O que a gente faz
 
-| | |
+| Serviço | O que entrega |
 |---|---|
 | 🌐 **Sites** | Institucional, landing page, portfólio, loja ou o que o seu negócio precisar. Rápido e pensado para o celular. |
 | ⚙️ **Sistemas** | Estoque, pedidos, agendamento, controle de obras. Sistemas que trabalham enquanto você atende. |
